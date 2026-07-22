@@ -9,6 +9,13 @@
 - Read the `mud_manager` SDK to see how an agent would connect over telnet.
 - Looked at the agent architecture options below.
 
+## Proof
+
+Logged in as `admin` and ran `score` — the first character is the level-34
+Implementor, which confirms the MUD is running and reachable on port 4000:
+
+![admin score showing Admin the Implementor (level 34)](../../week0_explore/docs/screenshots/mud-score.png)
+
 ## Architectures I considered
 
 1. An agent file with referenced docs (`AGENT.md`, `@docs/*.md`)
